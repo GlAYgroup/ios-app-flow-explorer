@@ -1,0 +1,39 @@
+{
+  "name": "screenflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "iPhone実機上のiOSアプリをAppium + XCUITestで操作観察し、画面遷移図(FigJam)を生成するツール",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GlAYgroup/ios-app-flow-explorer.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "setup": "tsx src/index.ts setup",
+    "appium": "appium",
+    "explore": "tsx src/index.ts explore",
+    "export:figjam": "tsx src/index.ts export:figjam",
+    "report": "tsx src/index.ts report",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0",
+    "dotenv": "^16.4.7",
+    "fast-xml-parser": "^4.5.1",
+    "sharp": "^0.34.2",
+    "uuid": "^11.0.5",
+    "webdriverio": "^9.9.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "appium": "^3.4.2",
+    "appium-xcuitest-driver": "^11.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.wda/
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.claude/references/
+.claude/skills/
+*.log
+.DS_Store
+
+# 探索で生成される成果物 (ディレクトリ構造のみ残す)
+output/*
+!output/screens/
+!output/sources/
+output/screens/*
+output/sources/*
+!output/screens/.gitkeep
+!output/sources/.gitkeep
+
+# アプリごとの探索成果物 (他社アプリのスクショ・解析結果を含むため公開しない)
+output_*/
